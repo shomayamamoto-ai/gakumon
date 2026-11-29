@@ -88,7 +88,7 @@ GK.addBook({
             { q: '看護目標の書き方として最も適切なものはどれ?', c: ['看護師が患者を励ます', '患者が元気になる', '安全に気をつける', '患者が1週間後までに、つかまり立ちで洗面所まで歩ける'], a: 3, e: '患者を主語にし、いつまでに何ができるかを具体的に書くと、評価がしやすくなります。' },
             { q: '評価の結果、目標が達成できなかったときはどうする?', c: ['再びアセスメントにもどって計画を見直す', 'その患者の看護を終える', '同じ計画を変えずに続けるしかない', '目標を記録から消す'], a: 0, e: '看護過程は輪のような手順で、評価をもとにアセスメントや計画を見直します。' }
           ],
-          papers: [{ t: 'Lotfi, M., Zamanzadeh, V., Valizadeh, L., & Khajehgoodari, M.(2019)「The implementation of the nursing process in lower-income countries: An integrative review」Nursing Open', p: '看護過程が実際の病院でどのように使われているかについて、さまざまな研究をまとめた総説です。看護師や管理者は看護過程を取り入れることに前向きである一方、人手や記録の道具(電子カルテなど)が足りず、十分に実施できていない現状が示されました。看護過程は、考え方を学ぶだけでなく、それを支える体制づくりも必要であることがわかります。', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6917928/' }],
+          papers: [{ t: 'Lotfi, M., Zamanzadeh, V., Valizadeh, L., & Khajehgoodari, M.(2019)「The implementation of the nursing process in lower-income countries: An integrative review」Nursing Open', p: '看護過程が主に低所得・中所得国の病院でどのように使われているかについて、さまざまな研究をまとめた総説です。看護師や管理者は看護過程を取り入れることに前向きである一方、人手や記録の道具(電子カルテなど)が足りず、十分に実施できていない現状が示されました。看護過程は、考え方を学ぶだけでなく、それを支える体制づくりも必要であることがわかります。', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6917928/' }],
           next: ['看護過程論', '基礎看護学実習', 'フィジカルアセスメント', '看護記録'],
           src: [{ t: '医療法 第1条の4(e-Gov法令検索)', u: 'https://laws.e-gov.go.jp/law/323AC0000000205' }]
         },
