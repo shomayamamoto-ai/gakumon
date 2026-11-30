@@ -12,7 +12,7 @@ GK.addBook({
   short: '法学',              // 短い名前(上のバー・本棚)
   field: 'social',            // 分野:humanities(人文)/social(社会)/science(理学)/engineering(工学・情報)/life(医療・生命・農)/design(建築・芸術)
   color: '#1d6f8a',           // 表紙の色(濃いめ。白文字が読める色)
-  motif: 'scale',             // 表紙の図柄:scale / book / graph / atom / flask / leaf / gear / heart / globe / brain / code / pen / building / sigma / people / coin
+  motif: 'scale',             // 表紙の図柄:scale / book / graph / atom / flask / leaf / gear / heart / globe / brain / code / pen / building / sigma / people / coin / pill / palette / tree
   faculty: ['法学部'],        // この学問を学べる主な学部(目安)
   about: 'この学問は何を…',    // この学問とは(2〜4文)
   fit: ['…が好き', '…'],      // 向いている人(3つ)

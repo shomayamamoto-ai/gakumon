@@ -86,6 +86,9 @@
     building: '<path d="M10 66h60M16 66V30l24-16 24 16v36"/><path d="M26 66V44h12v22M46 40h10v8H46zM26 32h28"/>',
     sigma: '<path d="M58 14H18l20 24-20 24h40"/><path d="M58 14v6M58 62v-6"/>',
     people: '<circle cx="28" cy="24" r="8"/><circle cx="54" cy="28" r="7"/><path d="M12 62c0-12 7-20 16-20s16 8 16 20M42 62c0-10 5-17 12-17s12 7 12 17"/>',
+    pill: '<rect x="10" y="24" width="44" height="20" rx="10" transform="rotate(-30 32 34)"/><path d="M32 24v20" transform="rotate(-30 32 34)"/><circle cx="60" cy="57" r="11"/><path d="M52 57h16"/>',
+    palette: '<path d="M40 12C23 12 10 24 10 39s12 26 28 26c6 0 8-4 6-8s0-8 6-8h8c8 0 14-6 14-14C72 22 58 12 40 12z"/><circle cx="26" cy="31" r="4"/><circle cx="40" cy="24" r="4"/><circle cx="54" cy="29" r="4"/><circle cx="24" cy="46" r="4"/>',
+    tree: '<path d="M40 70V44M40 54l-9-7M40 49l8-6"/><path d="M40 8c-12 0-21 9-21 20 0 9 7 16 16 16h10c9 0 16-7 16-16 0-11-9-20-21-20z"/><path d="M14 70h52"/>',
     coin: '<ellipse cx="40" cy="22" rx="22" ry="8"/><path d="M18 22v12c0 4 10 8 22 8s22-4 22-8V22M18 34v12c0 4 10 8 22 8s22-4 22-8V34M18 46v12c0 4 10 8 22 8s22-4 22-8V46"/>'
   };
   function cover(b, big) {
