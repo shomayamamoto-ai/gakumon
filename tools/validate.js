@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const dir = path.join(__dirname, '..', 'js', 'data');
 const files = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync(dir).filter(f => f.endsWith('.js')).map(f => path.join(dir, f));
 const FIELDS = ['humanities', 'social', 'science', 'engineering', 'life', 'design'];
-const MOTIFS = ['scale', 'book', 'graph', 'atom', 'flask', 'leaf', 'gear', 'heart', 'globe', 'brain', 'code', 'pen', 'building', 'sigma', 'people', 'coin', 'pill', 'palette', 'tree'];
+const MOTIFS = ['scale', 'book', 'graph', 'atom', 'flask', 'leaf', 'gear', 'heart', 'globe', 'brain', 'code', 'pen', 'building', 'sigma', 'people', 'coin', 'pill', 'palette', 'tree', 'mountain', 'hands', 'apple'];
 let errs = 0, books = [], pageIds = new Set(), bookIds = new Set();
 const err = (f, m) => { errs++; console.log('✗ ' + path.basename(f) + ': ' + m); };
 const str = v => typeof v === 'string' && v.trim().length > 0;
